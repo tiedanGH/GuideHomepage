@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LGTBot S0 排位赛：赛季积分榜、实时天梯与个人战绩查询"/>
+    <meta name="robots" content="noindex"/>
+    <meta property="og:image" content="https://tiedan.site/assets/icons/favicon.png">
+
+    <title>LGTBot S0 排位赛</title>
+    <link rel="icon" href="/assets/icons/trophy.ico">
+    <link rel="apple-touch-icon" href="/pages/match/assets/img/apple-touch-icon.png"/>
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        a {
+            color: #3a0ca3;
+        }
+    </style>
+</head>
+<body>
+
+<p>正在跳转到 LGTBot S0 排位赛……</p>
+<p>如果没有自动跳转，请<a id="target" href="http://8.138.178.120:8080/">点击这里</a></p>
+
+<!-- 只用 JS 跳转、不用 meta refresh：QQ/微信抓取分享卡片时不执行 JS，卡片会显示本页标题和简介 -->
+<script>
+    location.replace(document.getElementById("target").href);
+</script>
+
+</body>
+</html>
