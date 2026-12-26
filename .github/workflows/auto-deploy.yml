@@ -20,5 +20,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Check data format
+        run: python3 .github/scripts/check-data.py
+
       - name: Deploy
         run: bash .github/scripts/auto-deploy.sh
