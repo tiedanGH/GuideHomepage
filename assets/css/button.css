@@ -191,14 +191,16 @@
 
 /* 赞助支持按钮 */
 .button.support {
-    background: linear-gradient(135deg, #ff5252, #ff9130);
+    background: linear-gradient(135deg, #ff5252, #ff9130) border-box;
     height: 35px;
     border: 2px solid transparent;
     box-shadow: 0 4px 15px rgba(255, 108, 60, 0.35);
 }
 .button.support:hover {
-    background: linear-gradient(135deg, #ff6b6b, #ffa64d);
-    box-shadow: 0 6px 20px rgba(255, 108, 60, 0.5);
+    background: linear-gradient(135deg, #ff6b6b, #ffa64d) border-box;
+    border-color: #d84315;
+    box-shadow: 0 4px 15px rgba(255, 108, 60, 0.5);
+    transform: none;
 }
 /* 心形图标 */
 .button.support .btn-icon {
