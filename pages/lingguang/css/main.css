@@ -103,6 +103,10 @@ body.initialized .category:not(.collapsed) .category-title::after {
     color: #e84393;
     border-color: #e84393;
 }
+.category-title.card-battle {
+    color: #ad1457;
+    border-color: #ad1457;
+}
 .category-title.text-adventure {
     color: #16a085;
     border-color: #16a085;
@@ -111,9 +115,17 @@ body.initialized .category:not(.collapsed) .category-title::after {
     color: #5dade2;
     border-color: #5dade2;
 }
+.category-title.adventure {
+    color: #a0703c;
+    border-color: #a0703c;
+}
 .category-title.parkour {
     color: #ff9f43;
     border-color: #ff9f43;
+}
+.category-title.racing {
+    color: #ff5722;
+    border-color: #ff5722;
 }
 .category-title.operation {
     color: #ff4757;
@@ -126,6 +138,10 @@ body.initialized .category:not(.collapsed) .category-title::after {
 .category-title.roguelite {
     color: #e74c3c;
     border-color: #c0392b;
+}
+.category-title.defense {
+    color: #7cb342;
+    border-color: #7cb342;
 }
 .category-title.luck {
     color: #f7d046;
@@ -158,6 +174,10 @@ body.initialized .category:not(.collapsed) .category-title::after {
 .category-title.arcade {
     color: #ff7a18;
     border-color: #ff7a18;
+}
+.category-title.shooter {
+    color: #3f51b5;
+    border-color: #3f51b5;
 }
 .category-title.battle-duo {
     color: #e74c3c;
@@ -240,6 +260,10 @@ body.initialized .category:not(.collapsed) .button-grid {
     background: rgba(0, 0, 0, 0.3);
     padding: 1px 4px;
     border-radius: 4px;
+}
+/* 分享链接已过期标记 */
+.note.expired {
+    background: #7f1d1d;
 }
 
 /* disclaimer样式 */
