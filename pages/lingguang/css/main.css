@@ -41,8 +41,9 @@ h1 {
     color: transparent;
 }
 
-/* 展开全部按钮 */
-#toggleAll {
+/* 展开全部、重新加载按钮 */
+#toggleAll,
+.retry {
     display: inline-block;
     padding: 8px 16px;
     font-size: 14px;
@@ -52,11 +53,13 @@ h1 {
     cursor: pointer;
     transition: all 0.2s ease;
 }
-#toggleAll:hover {
+#toggleAll:hover,
+.retry:hover {
     background: #f5f5f5;
     border-color: #bbb;
 }
-#toggleAll:active {
+#toggleAll:active,
+.retry:active {
     transform: scale(0.96);
 }
 
@@ -264,6 +267,28 @@ body.initialized .category:not(.collapsed) .button-grid {
 /* 分享链接已过期标记 */
 .note.expired {
     background: #7f1d1d;
+}
+
+/* 应用列表加载中和加载失败 */
+#appList.loading {
+    min-height: 100vh;
+}
+#appList.loading::before,
+.load-error {
+    display: block;
+    margin: 40px 0;
+    color: #888;
+    text-align: center;
+}
+.load-error .retry {
+    margin-left: 12px;
+}
+#appList.loading::before {
+    content: "正在加载应用列表…";
+    animation: show-loading 0.5s step-end; /* 超过 0.5 秒才显示，避免一闪而过 */
+}
+@keyframes show-loading {
+    from { visibility: hidden; }
 }
 
 /* disclaimer样式 */

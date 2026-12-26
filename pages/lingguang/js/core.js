@@ -1,7 +1,8 @@
 
 let starFilterActive = false;
 
-document.addEventListener("DOMContentLoaded", () => {
+// 应用列表生成后再初始化；浏览器缓存的旧页面没有 appsReady，列表已在页面中，直接初始化
+(window.appsReady || Promise.resolve()).then(() => {
 
     const searchInput = document.getElementById('searchInput');
     const allCategories = document.querySelectorAll('.category');
