@@ -41,7 +41,18 @@
     position: absolute;
     right: 6px;
     bottom: 2px;
+    font-size: 11px;
+    opacity: 0.8;
+    pointer-events: none;
+}
+.button.child .author {
     font-size: 9px;
+}
+.note {
+    position: absolute;
+    right: 6px;
+    top: 2px;
+    font-size: 11px;
     opacity: 0.8;
     pointer-events: none;
 }
@@ -97,6 +108,24 @@
     background: linear-gradient(145deg, #1a1a1a, #3a3a3a);
     box-shadow: inset 0 0 0 2px #c4322f, 0 6px 20px rgba(196, 50, 47, 0.6);
     color: #ff4945;
+}
+
+/* 云顶之骰按钮 */
+.button.dice {
+    background: linear-gradient(160deg, #41615a, #1d3431);
+    box-shadow: inset 0 0 0 2px #4f341e, inset 0 0 0 3px rgba(232, 182, 75, 0.5), 0 4px 15px rgba(29, 52, 49, 0.55);
+    color: #eaf1f8;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+.button.dice:hover {
+    background: linear-gradient(160deg, #4d7168, #274540);
+    box-shadow: inset 0 0 0 2px #6b4626, inset 0 0 0 3px #f6c860, 0 6px 20px rgba(232, 182, 75, 0.5);
+    color: #ffd77e;
+}
+/* 作者小字避开内侧金线 */
+.button.dice .author {
+    right: 8px;
+    bottom: 4px;
 }
 
 /* AgentGame按钮 */
