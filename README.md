@@ -18,7 +18,8 @@
 
 ## 相关项目
 - 计中计
-- 云顶之骰
-- Agent Game
-- 大杀四方
-- 恶魔的游戏
+- LGTBot 数据面板
+- 云顶之骰（by 黑桃3）
+- Agent Game（by guest）
+- 大杀四方（by balk）
+- 恶魔的游戏（by Hc）
